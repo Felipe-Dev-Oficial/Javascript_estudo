@@ -61,3 +61,10 @@ console.log(`Detalhes do ${people}: ${JSON.stringify(info_people)}`) //interpola
 console.log(`A pessoa se chama ${info_people.name} e reside na cidade de ${info_people.location.cidade} e no estado de ${info_people.estado}`);//acessando uma propriedade específica de um objeto
 
 console.log(info_people);
+
+//criação e declaração de array
+const persons = ["Felipe", "Karen", "Angel", "Dexter"];
+
+persons[1] = "Yogi" //altere a propriedade do índice 
+
+console.log(persons);
